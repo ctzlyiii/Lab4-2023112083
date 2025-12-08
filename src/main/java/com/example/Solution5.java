@@ -1,6 +1,8 @@
+package com.example;
+
 import java.util.Arrays;
 
-class Solution5 {
+public class Solution5 {
     static final int P = 1000000007;
     static final int MAX_N = 100005;
 
