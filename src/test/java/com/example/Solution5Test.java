@@ -15,11 +15,11 @@ public class Solution5Test {
     
     @Test
     public void testExample1() {
-       int[] nums = {3, 5, 6, 7};
-       int target = 9;
-       int expected = 999; 
-       int result = solution.numSubseq(nums, target);
-       assertEquals("测试示例1", expected, result);
+        int[] nums = {3, 5, 6, 7};
+        int target = 9;
+        int expected = 4;
+        int result = solution.numSubseq(nums, target);
+        assertEquals("测试示例1", expected, result);
     }
     
     @Test
